@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dynamic Island Pro</string>
+    <string name="notif_service_name">Dynamic Island Bildirim Dinleyicisi</string>
+</resources>
